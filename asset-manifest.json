@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/Project-for-Netsells/static/css/main.0f71cd5d.css",
+    "main.js": "/Project-for-Netsells/static/js/main.dc7a918a.js",
+    "static/js/787.0083c308.chunk.js": "/Project-for-Netsells/static/js/787.0083c308.chunk.js",
+    "static/media/background-start.png": "/Project-for-Netsells/static/media/background-start.fdb0cc239ad05e5ea938.png",
+    "static/media/background-success.png": "/Project-for-Netsells/static/media/background-success.da4c75635cd1ee1d1364.png",
+    "static/media/background-common.png": "/Project-for-Netsells/static/media/background-common.e3f65cc93488a2b4e1f3.png",
+    "static/media/moon.svg": "/Project-for-Netsells/static/media/moon.4825a9229891c5d70a58917572f6c794.svg",
+    "static/media/sun.svg": "/Project-for-Netsells/static/media/sun.8800a4fbdaf52e95984dd4249daeb516.svg",
+    "index.html": "/Project-for-Netsells/index.html",
+    "static/media/file-empty.svg": "/Project-for-Netsells/static/media/file-empty.ad6266b160f076a69934.svg",
+    "static/media/file-uploaded.svg": "/Project-for-Netsells/static/media/file-uploaded.a238663447682484600f.svg",
+    "static/media/arrow-right.svg": "/Project-for-Netsells/static/media/arrow-right.52d884aa42947f787cff.svg",
+    "main.0f71cd5d.css.map": "/Project-for-Netsells/static/css/main.0f71cd5d.css.map",
+    "main.dc7a918a.js.map": "/Project-for-Netsells/static/js/main.dc7a918a.js.map",
+    "787.0083c308.chunk.js.map": "/Project-for-Netsells/static/js/787.0083c308.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0f71cd5d.css",
+    "static/js/main.dc7a918a.js"
+  ]
+}
